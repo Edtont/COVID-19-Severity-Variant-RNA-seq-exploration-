@@ -1,0 +1,13 @@
+{
+  "name": "MSc Bioinformatics Environment",
+  "image": "mcr.microsoft.com/devcontainers/miniconda:3",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "REngineering.r",
+        "ms-azuretools.vscode-docker"
+      ]
+    }
+  },
+  "postCreateCommand": "bash .devcontainer/setup.sh"
+}

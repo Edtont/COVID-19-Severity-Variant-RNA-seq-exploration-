@@ -1,0 +1,12 @@
+# Ignore all data downloads
+data/
+
+# Ignore heavy trained R machine learning model saves and large tables
+*.RData
+*.rds
+*.csv
+*.tsv
+
+# Ignore hidden system files from different PCs
+.DS_Store
+Thumbs.db
